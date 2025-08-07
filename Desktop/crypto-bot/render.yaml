@@ -2,14 +2,12 @@ services:
   - type: worker
     name: crypto-signal-bot
     env: python
+    plan: free
     buildCommand: pip install -r requirements.txt
     startCommand: python main.py
-    plan: free
     autoDeploy: true
     envVars:
       - key: TELEGRAM_TOKEN
         value: 7374947003:AAH5dHYuJ5opo7jIqroOocI5LqbEPks1jaQ
       - key: CHAT_ID
         value: "@cryptosignal636"
-
-
